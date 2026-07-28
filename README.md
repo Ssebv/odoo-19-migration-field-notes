@@ -1,5 +1,7 @@
 # Odoo 14 → 19 migration: field notes
 
+*🇪🇸 [Versión en español](README.es.md)*
+
 Notes from a production upgrade of an Odoo installation running four companies across three countries —
 around 228 installed modules, of which 41 were custom.
 
